@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services Page</title>
+  <style>
+    
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+
+.navbar {
+  background-color: #004466;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #00ccff;
+}
+
+/* Services section */
+.services-section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.services-section h1 {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.services-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.service-card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.service-card h2 {
+  margin-bottom: 1rem;
+  color: #004466;
+}
+
+footer {
+  background-color: #004466;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+}
+
+  </style>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">jobs verse</div>
+      <ul class="nav-links">
+        <li><a href="./jobs.html">Jobs</a></li>
+        <li><a href="./campany.html">Company</a></li>
+        <li><a href="./services.html" class="active">Services</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./sign.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="services-section">
+      <h1>Our Services</h1>
+      <div class="services-list">
+        <div class="service-card">
+          <h2>Web Development</h2>
+          <p>Custom websites and web apps built with modern technologies.</p>
+        </div>
+        <div class="service-card">
+          <h2>Mobile Apps</h2>
+          <p>iOS and Android app development for your business.</p>
+        </div>
+        <div class="service-card">
+          <h2>UI/UX Design</h2>
+          <p>Beautiful and user-friendly interface design services.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+</body>
+</html>

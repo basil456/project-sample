@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jobs Page</title>
+  <style>
+  
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+header {
+  background-color: #003366;
+  padding: 1rem 2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+.signup-btn {
+  background-color: #ffcc00;
+  color: #003366;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.jobs-section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.jobs-section h1 {
+  margin-bottom: 1.5rem;
+  color: #003366;
+}
+
+.job-listing {
+  background: #fff;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.job-listing h2 {
+  color: #0059b3;
+}
+
+  <link rel="stylesheet" href="style.css" />
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Jobs verse</div>
+      <ul class="nav-links">
+        <li><a href="./jobs.html">Jobs</a></li>
+        <li><a href="./campany.html">Company</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./sign.html" class="signup-btn">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="jobs" class="jobs-section">
+      <h1>Available Job Listings</h1>
+      <div class="job-listing">
+        <h2>Frontend Developer</h2>
+        <p>Location: Remote</p>
+        <p>Experience: 2+ years in React.js</p>
+      </div>
+
+      <div class="job-listing">
+        <h2>Backend Developer</h2>
+        <p>Location: New York, NY</p>
+        <p>Experience: 3+ years in Node.js</p>
+      </div>
+
+      <div class="job-listing">
+        <h2>UI/UX Designer</h2>
+        <p>Location: San Francisco, CA</p>
+        <p>Experience: 2+ years with Figma or Sketch</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

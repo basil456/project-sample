@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Company Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #007BFF;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 1.5em;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 1em;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #d4e4ff;
+    }
+
+    /* Main Content */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #007BFF;
+      margin-bottom: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#" class="logo">CompanyName</a>
+    <div class="nav-links">
+      <a href="./jobs.html">Jobs</a>
+      <a href="./campany.html">Company</a>
+      <a href="./services.html">Services</a>
+      <a href="./about.html">About</a>
+      <a href="./sign.html">Sign Up</a>
+    </div>
+  </nav>
+
+  
+  <div class="container">
+    <h1>Welcome to CompanyName</h1>
+    <p>
+      CompanyName is a forward-thinking organization dedicated to delivering innovative technology
+      and services to clients worldwide. With a strong presence in IT, sales, and marketing, we
+      empower professionals and businesses alike.
+    </p>
+
+    <p>
+      Our team is passionate about problem-solving and customer success. We provide scalable
+      solutions, from software development to strategic consulting, tailored to your business needs.
+    </p>
+
+    <p>
+      Join us on our journey as we continue to build a better future, one solution at a time.
+    </p>
+  </div>
+
+</body>
+</html>
